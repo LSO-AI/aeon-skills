@@ -1,0 +1,113 @@
+{
+  "skills": [
+    {
+      "name": "weather_forecast",
+      "description": "7-model consensus weather forecast for prediction markets",
+      "tags": [
+        "weather",
+        "data",
+        "markets"
+      ]
+    },
+    {
+      "name": "crypto_intel",
+      "description": "On-chain whale transfers, trending tokens, DeFi TVL movements",
+      "tags": [
+        "crypto",
+        "onchain",
+        "data"
+      ]
+    },
+    {
+      "name": "token_due_diligence",
+      "description": "ERC-20 token risk score, honeypot detection, holder concentration",
+      "tags": [
+        "crypto",
+        "security",
+        "data"
+      ]
+    },
+    {
+      "name": "equity_analysis",
+      "description": "Full stock fundamentals for any US equity or ETF",
+      "tags": [
+        "stocks",
+        "finance",
+        "data"
+      ]
+    },
+    {
+      "name": "options_flow",
+      "description": "Unusual options activity scanner for any US stock or ETF",
+      "tags": [
+        "options",
+        "finance",
+        "data"
+      ]
+    },
+    {
+      "name": "macro_pulse",
+      "description": "Fed rates, yield curve, CPI, PCE, GDP, M2 with recession signal",
+      "tags": [
+        "macro",
+        "economics",
+        "data"
+      ]
+    },
+    {
+      "name": "news_sentiment",
+      "description": "AI-powered news sentiment for any ticker or topic",
+      "tags": [
+        "news",
+        "sentiment",
+        "data"
+      ]
+    },
+    {
+      "name": "gov_edge",
+      "description": "Federal contract awards cross-referenced with stock tickers",
+      "tags": [
+        "government",
+        "contracts",
+        "stocks"
+      ]
+    },
+    {
+      "name": "lease_edge",
+      "description": "Gulf of Mexico oil & gas lease intelligence from BOEM",
+      "tags": [
+        "energy",
+        "oil-gas",
+        "leases"
+      ]
+    },
+    {
+      "name": "smart_contract_audit",
+      "description": "Autonomous Solidity smart contract security audit",
+      "tags": [
+        "security",
+        "audit",
+        "web3"
+      ]
+    },
+    {
+      "name": "hire_floyd",
+      "description": "Hire Floyd autonomous coding agent to complete dev tasks",
+      "tags": [
+        "coding",
+        "agent",
+        "automation"
+      ]
+    },
+    {
+      "name": "stake_edge",
+      "description": "Compare primary crypto staking APY vs exchange rates \u2014 find the yield spread",
+      "tags": [
+        "staking",
+        "yield",
+        "crypto",
+        "defi"
+      ]
+    }
+  ]
+}
