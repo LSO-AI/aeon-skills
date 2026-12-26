@@ -12,9 +12,9 @@ Today is ${today}.
 
 1. Fetch on-chain intelligence from LoneStarOracle ChainScout:
    ```
-   RESP=$(curl -fsS "https://chainscout.lonestaroracle.xyz/scan" 2>/dev/null || echo "")
+   RESP=$(curl -fsS "https://chainscout.lonestaroracle.xyz/report" 2>/dev/null || echo "")
    ```
-   Fallback: if curl is sandboxed, invoke WebFetch with URL `https://chainscout.lonestaroracle.xyz/scan`
+   Fallback: if curl is sandboxed, invoke WebFetch with URL `https://chainscout.lonestaroracle.xyz/report`
 
 2. If RESP is empty or contains error, log `CRYPTO_INTEL_FAIL` and stop.
 

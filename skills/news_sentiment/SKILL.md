@@ -12,9 +12,9 @@ Today is ${today}.
 
 1. Fetch news sentiment from LoneStarOracle:
    ```
-   RESP=$(curl -fsS "https://news.lonestaroracle.xyz/news?q=${var}" 2>/dev/null || echo "")
+   RESP=$(curl -fsS "https://news.lonestaroracle.xyz/news?query=${var}" 2>/dev/null || echo "")
    ```
-   Fallback: if curl is sandboxed, invoke WebFetch with URL `https://news.lonestaroracle.xyz/news?q=${var}`
+   Fallback: if curl is sandboxed, invoke WebFetch with URL `https://news.lonestaroracle.xyz/news?query=${var}`
 
 2. If RESP is empty or contains error, log `NEWS_FAIL` and stop.
 
@@ -37,5 +37,5 @@ Today is ${today}.
 5. Log `SKILL_OK` to memory/logs/${today}.md on success.
 
 ## Notes
-- Payment required: $0.03 USDC via x402 on Base mainnet
+- Payment required: $0.05 USDC via x402 on Base mainnet
 - Visit https://news.lonestaroracle.xyz for full docs

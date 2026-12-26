@@ -39,5 +39,5 @@ Today is ${today}.
 5. Log `SKILL_OK` to memory/logs/${today}.md on success.
 
 ## Notes
-- Payment required: $0.02 USDC via x402 on Base mainnet
+- Payment required: $0.05 USDC via x402 on Base mainnet
 - Visit https://macro.lonestaroracle.xyz for full docs

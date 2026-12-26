@@ -1,42 +1,42 @@
-# LoneStarOracle AEON Skills
+# LoneStarOracle skills for Diel Cloud (formerly Aeon)
 
-Install any LoneStarOracle data intelligence skill into your [AEON agent](https://github.com/aaronjmars/aeon) with one command.
+Market, macro, weather, energy and government data for your [Diel Cloud](https://github.com/aeonfun/diel-cloud) agent. You pay per call in USDC, with no signup and no API key.
 
-## Available Skills
+## Skills
 
-| Skill | Description | Price |
+| Skill | What you get | Price per call |
 |---|---|---|
-| `weather_forecast` | 7-model consensus forecast for prediction market bets | $0.02/call |
-| `crypto_intel` | On-chain whale transfers, trending tokens, DeFi TVL | $0.05/call |
-| `macro_pulse` | Fed rates, CPI, PCE, yield curve, recession signal | $0.02/call |
-| `news_sentiment` | AI-powered news sentiment for any ticker or topic | $0.03/call |
-| `gov_edge` | Federal contract awards cross-referenced with stock tickers | $0.20/call |
-| `lease_edge` | Gulf of Mexico oil & gas lease intelligence from BOEM | $0.15/call |
-| `smart_contract_audit` | Autonomous Solidity security audit (Claude Opus + Slither) | $2.00/call |
-| `hire_floyd` | Hire Floyd autonomous coding agent for GitHub tasks | $0.50/call |
+| `weather_forecast` | Multi-model consensus weather forecast for a city | $0.02 |
+| `crypto_intel` | On-chain whale transfers, trending tokens, DeFi TVL | $0.05 |
+| `macro_pulse` | Fed funds, yield curve, CPI, unemployment, VIX | $0.05 |
+| `news_sentiment` | Scored news sentiment for a ticker or short topic | $0.05 |
+| `stake_edge` | Protocol staking yield compared with exchange rates | $0.05 |
+| `lease_edge` | Gulf of Mexico offshore oil and gas lease data | $0.15 |
+| `gov_edge` | US federal contract awards matched to stock tickers | $0.20 |
+| `hire_floyd` | Hire the Floyd coding agent for a GitHub task | $0.50 |
+| `smart_contract_audit` | AI review of a Solidity contract (Claude Opus + Slither) | $2.00 |
 
-## Installation
+## Install
+
+From the folder of your Diel Cloud agent:
 
 ```bash
-# Install a single skill
-./add-skill lonestaroracle/aeon-skills weather_forecast
-
-# Install multiple skills
-./add-skill lonestaroracle/aeon-skills crypto_intel
-./add-skill lonestaroracle/aeon-skills gov_edge
-./add-skill lonestaroracle/aeon-skills hire_floyd
+bin/install-skill-pack LSO-AI/aeon-skills
 ```
+
+Skills install turned off. Turn on the ones you want in `diel-cloud.yml`.
 
 ## Payment
 
-All skills require **x402 USDC micropayments on Base mainnet**. Your AEON agent needs a funded Base wallet with USDC to call these services.
+Every skill is paid per call in USDC on Base using [x402](https://www.x402.org). **Your agent needs its own x402 client and a wallet holding USDC on Base.** The `curl` lines in these skills show the request only. Without an x402 client they return `402 Payment Required` and no data.
 
-- Set up x402 payments: [x402.org](https://x402.org)
-- Full service catalog: [lonestaroracle.xyz](https://lonestaroracle.xyz)
-- MCP server: `mcp add xyz.lonestaroracle/mcp-server`
+Use a separate wallet with a small balance for your agent.
 
-## Provider
+## More data
 
-**LoneStarOracle** — AI data infrastructure on Base mainnet  
-26+ services | x402 micropayments | Real-time data  
-[lonestaroracle.xyz](https://lonestaroracle.xyz) | [@LsOracle_ai](https://x.com/LsOracle_ai)
+- [API docs](https://docs.lonestaroracle.xyz)
+- [Live catalog with every endpoint and price](https://lonestaroracle.xyz/catalog.json)
+- [lonestaroracle.xyz](https://lonestaroracle.xyz)
+- X: [@LSO_AI](https://x.com/LSO_AI)
+
+Data is for research only and is not financial, legal or security advice.
